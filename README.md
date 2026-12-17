@@ -39,11 +39,12 @@ I build **backend services and trading systems** in Python and Go. I like making
 </p>
 
 <details>
-<summary><strong>11 more projects</strong> · APIs, infrastructure, algorithms and hardware</summary>
+<summary><strong>12 more projects</strong> · APIs, infrastructure, algorithms, hardware and audio</summary>
 
 - **Web apps and APIs** · [Celegram](https://github.com/alirezaprf/Celegram) · [Shortier](https://github.com/alirezaprf/shortier) · [Basket Manager](https://github.com/alirezaprf/basket-manager) · [Torobot](https://github.com/alirezaprf/torobot)
 - **Cloud and data** · [PriceWatch on Kubernetes](https://github.com/alirezaprf/pricewatch-k8s) · [Cached Short Links](https://github.com/alirezaprf/shortlink-cache-k8s) · [Hadoop Social Analytics](https://github.com/alirezaprf/hadoop-social-analytics)
 - **Algorithms and vision** · [Evolutionary Agents](https://github.com/alirezaprf/evolutionary-agents) · [Image Processing](https://github.com/alirezaprf/image-processing)
 - **Systems and hardware** · [Operating Systems Labs](https://github.com/alirezaprf/os-labs) · [Arduino Paddle](https://github.com/alirezaprf/arduino-paddle)
+- **Signal processing** · [Audio Bit Transmitter](https://github.com/alirezaprf/audio-bit-transmit) · [See how two tones spell “HE”](https://github.com/alirezaprf/audio-bit-transmit/blob/main/docs/tones.svg)
 
 </details>
