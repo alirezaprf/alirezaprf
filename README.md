@@ -17,7 +17,7 @@ I like building complex systems with simple designs. To me, the cleverest soluti
 
 - **Web apps and APIs** · [Chess Room](https://github.com/alirezaprf/chess-room) · [Celegram](https://github.com/alirezaprf/Celegram) · [Shortier](https://github.com/alirezaprf/shortier) · [Basket Manager](https://github.com/alirezaprf/basket-manager) · [Torobot](https://github.com/alirezaprf/torobot)
 - **Cloud and data** · [PriceWatch on Kubernetes](https://github.com/alirezaprf/pricewatch-k8s) · [Cached Short Links](https://github.com/alirezaprf/shortlink-cache-k8s) · [Hadoop Social Analytics](https://github.com/alirezaprf/hadoop-social-analytics)
-- **Machine learning and search** · [Neural Network in NumPy](https://github.com/alirezaprf/numpy-neural-network) · [Persian Search](https://github.com/alirezaprf/persian-search)
+- **Machine learning and search** · [Promotion Intelligence](https://github.com/alirezaprf/promotion-intelligence) · [Neural Network in NumPy](https://github.com/alirezaprf/numpy-neural-network) · [Persian Search](https://github.com/alirezaprf/persian-search)
 - **Algorithms and vision** · [Evolutionary Agents](https://github.com/alirezaprf/evolutionary-agents) · [Image Processing](https://github.com/alirezaprf/image-processing)
 - **Systems and hardware** · [Operating Systems Labs](https://github.com/alirezaprf/os-labs) · [Arduino Paddle](https://github.com/alirezaprf/arduino-paddle)
 - **Signal processing** · [Audio Bit Transmitter](https://github.com/alirezaprf/audio-bit-transmit)
